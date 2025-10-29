@@ -1,0 +1,9 @@
+Name: nguyen a
+ID: 12345678
+Phone: 0123456789
+Score 1: 7
+Score 2: 8
+Score 3: 9
+Average: 8,00
+
+

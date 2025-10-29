@@ -1,0 +1,22 @@
+Tên phim: One Piece Red
+Giá vé: 120000
+Phòng chiếu: 2
+Chỗ ngồi: B1 B2 B3 C3
+Tổng vé: 15
+Đã bán: 4
+Còn lại: 11
+Tỷ lệ bán: 26,67%
+Doanh thu: 720.000
+Xếp hạng: 1
+--------------------------------------------------
+Tên phim: Conan Movie
+Giá vé: 100000
+Phòng chiếu: 1
+Chỗ ngồi: A1 A2 B2 B3
+Tổng vé: 15
+Đã bán: 4
+Còn lại: 11
+Tỷ lệ bán: 26,67%
+Doanh thu: 525.000
+Xếp hạng: 2
+--------------------------------------------------
